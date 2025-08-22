@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="calculater.css" >
+</head>
+<body>
+  <div style="display: flex; gap: 30px; align-items: flex-start;">
+    <div class="Calculator">
+      <div class="display">
+        <input type="text" id="InputBox" value="0" placeholder="0" disabled >
+      </div>
+      <div class="Row">
+        <button type="button" class="oprater" id="red">AC</button>
+        <button type="button" class="oprater" id="red">DEL</button>
+        <button type="button" class="oprater" id="red">.</button>
+        <button type="button" class="oprater" id="red">/</button>
+      </div>
+      <div class="Row">
+        <button type="button">7</button>
+        <button type="button">8</button>
+        <button type="button">9</button>
+        <button type="button" class="oprater" id="red">x</button>
+      </div>
+      <div class="Row">
+        <button type="button">4</button>
+        <button type="button">5</button>
+        <button type="button">6</button>
+        <button type="button" class="oprater" id="red">+</button>
+      </div>
+      <div class="Row">
+        <button type="button">1</button>
+        <button type="button">2</button>
+        <button type="button">3</button>
+        <button type="button" class="oprater" id="red">-</button>
+      </div>
+      <div class="Row">
+        <button type="button" class="oprater" id="red">(</button>
+        <button type="button">0</button>
+        <button type="button" class="oprater" id="red">)</button>
+        <button type="button" id="eqbtn">=</button>
+      </div>
+    </div>
+    
+    <div class="history-panel">
+        <h2 style="color:white;">History</h2>
+        <div>
+        <button id="clearHistoryBtn"class="but"> Clear History</button>
+    </div>  
+        <ul id="historyList"></ul>
+</div>
+  </div>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
